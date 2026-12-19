@@ -1,0 +1,1560 @@
+[
+ {
+  "id": "marvel",
+  "name": "Marvel",
+  "items": [
+   {
+    "id": "tt0371746",
+    "title": "Iron Man",
+    "year": 2008,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTczNTI2ODUwOF5BMl5BanBnXkFtZTcwMTU0NTIzMw@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0800080",
+    "title": "The Incredible Hulk",
+    "year": 2008,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTUyNzk3MjA1OF5BMl5BanBnXkFtZTcwMTE1Njg2MQ@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1228705",
+    "title": "Iron Man 2",
+    "year": 2010,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWYyOGQzOGYtMGQ1My00ZWYxLTgzZjktZWYzN2IwYjkxYzM0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0800369",
+    "title": "Thor",
+    "year": 2011,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjRhNGZjZjEtYTQzYS00OWUxLThjNGEtMTIwMTE2ZDFlZTZkXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0458339",
+    "title": "Captain America: The First Avenger",
+    "year": 2011,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzUyM2YyY2MtNzNlMS00MWU5LTgxNjAtNzZlNmI2NjU2NDZlXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0848228",
+    "title": "The Avengers",
+    "year": 2012,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGE0YTVjNzUtNzJjOS00NGNlLTgxMzctZTY4YTE1Y2Y1ZTU4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1300854",
+    "title": "Iron Man 3",
+    "year": 2013,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjIzMzAzMjQyM15BMl5BanBnXkFtZTcwNzM2NjcyOQ@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1981115",
+    "title": "Thor: The Dark World",
+    "year": 2013,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQyNzAwOTUxOF5BMl5BanBnXkFtZTcwMTE0OTc5OQ@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1843866",
+    "title": "Captain America: The Winter Soldier",
+    "year": 2014,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWY1NjFmNDItZDhmOC00NjI1LWE0ZDItMTM0MjBjZThiOTQ2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2015381",
+    "title": "Guardians of the Galaxy",
+    "year": 2014,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2ZmNjQ2MzAtNDlhNi00MmQyLWJhZDMtNmJiMjFlOWY4MzcxXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2395427",
+    "title": "Avengers: Age of Ultron",
+    "year": 2015,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODBhYTg1NGQtNGVmNS00ZTdiLThjYTYtZDFkNzRiNTZmNDZjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0478970",
+    "title": "Ant-Man",
+    "year": 2015,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjM2NTQ5Mzc2M15BMl5BanBnXkFtZTgwNTcxMDI2NTE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3498820",
+    "title": "Captain America: Civil War",
+    "year": 2016,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjQ0MTgyNjAxMV5BMl5BanBnXkFtZTgwNjUzMDkyODE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1211837",
+    "title": "Doctor Strange",
+    "year": 2016,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjgwNzAzNjk1Nl5BMl5BanBnXkFtZTgwMzQ2NjI1OTE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3896198",
+    "title": "Guardians of the Galaxy: Vol. 2",
+    "year": 2017,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWE5MGI3MDctMmU5Ni00YzI2LWEzMTQtZGIyZDA5MzQzNDBhXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2250912",
+    "title": "Spider-Man: Homecoming",
+    "year": 2017,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODY2MTAzOTQ4M15BMl5BanBnXkFtZTgwNzg5MTE0MjI@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3501632",
+    "title": "Thor: Ragnarok",
+    "year": 2017,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMyNDkzMzI1OF5BMl5BanBnXkFtZTgwODcxODg5MjI@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1825683",
+    "title": "Black Panther",
+    "year": 2018,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTg1MTY2MjYzNV5BMl5BanBnXkFtZTgwMTc4NTMwNDI@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4154756",
+    "title": "Avengers: Infinity War",
+    "year": 2018,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMxNjY2MDU1OV5BMl5BanBnXkFtZTgwNzY1MTUwNTM@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt5095030",
+    "title": "Ant-Man and the Wasp",
+    "year": 2018,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODVkY2ZmZTAtYzFhMi00YzZlLWE2YWMtMDBiYjY2OTU4ZWM0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4154664",
+    "title": "Captain Marvel",
+    "year": 2019,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDI1NGU2ODAtNzBiNy00MWY5LWIyMGEtZjUxZjUwZmZiNjBlXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4154796",
+    "title": "Avengers: Endgame",
+    "year": 2019,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTc5MDE2ODcwNV5BMl5BanBnXkFtZTgwMzI2NzQ2NzM@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt6320628",
+    "title": "Spider-Man: Far from Home",
+    "year": 2019,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzNhNTE0NWQtN2E1Ny00NjcwLTg1YTctMGY1NmMwODJmY2NmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3480822",
+    "title": "Black Widow",
+    "year": 2021,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTMyZTA0ZTItYjY3Yi00ODNjLWExYTgtYzgxZTk0NTg0Y2FlXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9376612",
+    "title": "Shang-Chi and the Legend of the Ten Rings",
+    "year": 2021,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmY5MDcyNzAtYzg3MC00MGNlLTg3OGItNmRjYThkZGVlNzAyXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9032400",
+    "title": "Eternals",
+    "year": 2021,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTBiZjI2M2UtZTNiNy00NmU4LWJiMjYtZjk4MDIzMzhlMjFlXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10872600",
+    "title": "Spider-Man: No Way Home",
+    "year": 2021,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmFiZGZjMmEtMTA0Ni00MzA2LTljMTYtZGI2MGJmZWYzZTQ2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9419884",
+    "title": "Doctor Strange in the Multiverse of Madness",
+    "year": 2022,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2YxZGRjMzYtZjE1ZC00MDI0LThjZmQtZTZmMzVmMmQ2NzBmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10648342",
+    "title": "Thor: Love and Thunder",
+    "year": 2022,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjRiMDhiZjQtNjk5Yi00ZDcwLTkyYTEtMDc1NjdmNjFhNGIzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9114286",
+    "title": "Black Panther: Wakanda Forever",
+    "year": 2022,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWY5NDY1ZjItZDQxMy00MTAzLTgyOGQtNTQxYjFiMzZjMjUyXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10954600",
+    "title": "Ant-Man and the Wasp: Quantumania",
+    "year": 2023,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMThkYWY5ZjQtYjJlMS00MDFmLWFkYzEtODEzZjg5YWFmMGY4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt6791350",
+    "title": "Guardians of the Galaxy Vol. 3",
+    "year": 2023,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTJhOTMxMmItZmE0Ny00MDc3LWEzOGEtOGFkMzY4MWYyZDQ0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10676048",
+    "title": "The Marvels",
+    "year": 2023,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzczOWM4MzItMWMyOS00ZDczLWIxMzctNzBmYTgzOTI1MzI3XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt6263850",
+    "title": "Deadpool & Wolverine",
+    "year": 2024,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTk5ODY0MmQtMzA3Ni00NGY1LThiYzItZThiNjFiNDM4MTM3XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt14513804",
+    "title": "Captain America: Brave New World",
+    "year": 2025,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDRjY2E0ZmEtN2QwNi00NTEwLWI3MWItODNkMGYwYWFjNGE0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt20969586",
+    "title": "Thunderbolts*",
+    "year": 2025,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDIzNGUwZmYtODM0Yy00NjA3LTgxOGUtOTY0ZGM5MjBkM2I3XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10676052",
+    "title": "The Fantastic Four: First Steps",
+    "year": 2025,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGM5MzA3MDAtYmEwMi00ZDNiLTg4MDgtMTZjOTc0ZGMyNTIwXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt22084616",
+    "title": "Spider-Man: Brand New Day",
+    "year": 2026,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWNjYWM3NWItOGE0ZS00MWRjLThiZWEtYjc4ZmNmMmU5ZTVmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt21357150",
+    "title": "Avengers: Doomsday",
+    "year": 2026,
+    "type": "film",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9140560",
+    "title": "WandaVision",
+    "year": 2021,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTMxMmM1ODItMTZiMS00NjI1LWEwODctMjQ4ZjY4ODliNDI0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9208876",
+    "title": "The Falcon and the Winter Soldier",
+    "year": 2021,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmJkOGNlNmEtMmQyOS00YjZiLTgxM2EtNmEzNzUzNTU5ODYwXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9140554",
+    "title": "Loki",
+    "year": 2021,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzA2YjM2ZWQtYTZhMS00OTI3LTlhYzQtZjBiZWZkMDdlNjA5XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10168312",
+    "title": "What If...?",
+    "year": 2021,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWFiOTcwNzItMTg5Mi00ZTU4LThkZWYtYWNmZWQ1ODE5ZTVmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10160804",
+    "title": "Hawkeye",
+    "year": 2021,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGU5ZDBlOTAtOTZmYS00MWE0LTg0NzktNDcxZGJhN2FhZmM2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10234724",
+    "title": "Moon Knight",
+    "year": 2022,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDAzNmYwZjgtNDc3YS00ZDMyLTk0MjktMTg4MGNmNGU3MjlhXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10857164",
+    "title": "Ms. Marvel",
+    "year": 2022,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzlkNjBmOWUtOTgzZS00OWIzLThkNWEtZTg5MGY2ODAyYzZjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10857160",
+    "title": "She Hulk: Attorney at Law",
+    "year": 2022,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjg4ZTQ1MjctNzEyMS00YWM2LTk1ZTQtNDU3ZDJjNjhhMDhkXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt13157618",
+    "title": "Secret Invasion",
+    "year": 2023,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNmYzYzA2NzMtOTVmMC00ZDY4LThlMDctZmUyN2NlMjQ2ODViXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt13966962",
+    "title": "Echo",
+    "year": 2023,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGFiYzI1ZDctM2U1Zi00ZWI5LWFiMmQtNGU0NTU5MTg3OWM3XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt15571732",
+    "title": "Agatha All Along",
+    "year": 2024,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDcyZTNjOTEtNzc5Yy00Y2UzLThkMWYtNTY4YmM4OWI5OTMzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt18923754",
+    "title": "Daredevil: Born Again",
+    "year": 2025,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDBkMWRhMzEtM2M0Ny00OGZhLThkZGMtMTY1NWUwZWNhODdiXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt13623126",
+    "title": "Ironheart",
+    "year": 2025,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2EzMGZhOTktYjVhZi00NmIwLWIxZDEtNWUxZTQyNjhkYWQ4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt21066182",
+    "title": "Wonder Man",
+    "year": 2026,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDk5YzQ3NjQtNzY3MC00NzM3LWE4NzYtZGRkNDQxYjdiZDkyXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt16027014",
+    "title": "Marvel Zombies",
+    "year": 2025,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGNkYjI3ZWUtN2MzMS00NDg5LWE5MmYtZGE4Zjc0OGVhODM4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt13968252",
+    "title": "Eyes of Wakanda",
+    "year": 2025,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjhhOTE5ODgtNDFjOS00ZTdlLTgzYjAtNGU1NmM4YzkwYWMxXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt16027074",
+    "title": "Your Friendly Neighborhood Spider-Man",
+    "year": 2025,
+    "type": "series",
+    "group": "MCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTQxNTI2ZTMtZTYwZi00OTAxLTk0NTMtNTA3ZDM2ZDM5YmQ2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3322312",
+    "title": "Daredevil",
+    "year": 2015,
+    "type": "series",
+    "group": "Marvel TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODcwOTg2MDE3NF5BMl5BanBnXkFtZTgwNTUyNTY1NjM@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2357547",
+    "title": "Jessica Jones",
+    "year": 2015,
+    "type": "series",
+    "group": "Marvel TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDhhY2VlMWItMjM3Yi00MDc1LTlmYjctNjMzNDIxZjc5NGEwXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3322314",
+    "title": "Luke Cage",
+    "year": 2016,
+    "type": "series",
+    "group": "Marvel TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcyMzc1MjI5MF5BMl5BanBnXkFtZTgwMzE4ODY2OTE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3322310",
+    "title": "Iron Fist",
+    "year": 2017,
+    "type": "series",
+    "group": "Marvel TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjI5Mjg1NDcyOV5BMl5BanBnXkFtZTgwMjAxOTQ5MTI@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4230076",
+    "title": "The Defenders",
+    "year": 2017,
+    "type": "series",
+    "group": "Marvel TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTUwMjA5NTg4MF5BMl5BanBnXkFtZTgwODUyODkwMzI@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt5675620",
+    "title": "The Punisher",
+    "year": 2017,
+    "type": "series",
+    "group": "Marvel TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTI2NDllMjgtOWEyYi00Y2YxLThhYjQtNTQ0NTgwNDE1YmYzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2364582",
+    "title": "Agents of S.H.I.E.L.D.",
+    "year": 2013,
+    "type": "series",
+    "group": "Marvel TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkwODYyMjgzOV5BMl5BanBnXkFtZTgwODAzMTE5MjE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3475734",
+    "title": "Agent Carter",
+    "year": 2015,
+    "type": "series",
+    "group": "Marvel TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzk0MzkxODMwOV5BMl5BanBnXkFtZTgwMjQzODE4NzE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt16026746",
+    "title": "X-Men '97",
+    "year": 2024,
+    "type": "series",
+    "group": "Marvel TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDE0Zjk5OGYtZTk3OC00ZDZhLWE2NGQtNzc3NmJhNjljYzY5XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0120903",
+    "title": "X-Men",
+    "year": 2000,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzNjZjQwOTAtNWQ3NC00MmJlLThlZDEtZmUyMWQ3NmE4Y2Y5XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0290334",
+    "title": "X2: X-Men United",
+    "year": 2003,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDk0NjYxMzIzOF5BMl5BanBnXkFtZTYwMTc1MjU3._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0376994",
+    "title": "X-Men: The Last Stand",
+    "year": 2006,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMThmOWE3OWEtODJmNC00ZDEzLTk4MWUtNzEzM2RiNmJiZmU3XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0458525",
+    "title": "X-Men Origins: Wolverine",
+    "year": 2009,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjQwOGEzNjUtNDgwYS00NzUzLWJhZjAtNmFlNzY2YTQyOTllXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1270798",
+    "title": "X-Men: First Class",
+    "year": 2011,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTg5OTMxNzk4Nl5BMl5BanBnXkFtZTcwOTk1MjAwNQ@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1430132",
+    "title": "The Wolverine",
+    "year": 2013,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGU0MzRhMWEtYTBkNS00NzliLWJkMmUtMDFlMjkyOTkyYmZlXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1877832",
+    "title": "X-Men: Days of Future Past",
+    "year": 2014,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzNiYWE4NjMtMTU4OS00NmM4LWE4ZjAtYmE5OTA5NjkzODExXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1431045",
+    "title": "Deadpool",
+    "year": 2016,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzY3ZWU5NGQtOTViNC00ZWVmLTliNjAtNzViNzlkZWQ4YzQ4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3385516",
+    "title": "X-Men: Apocalypse",
+    "year": 2016,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjVhNWY3NjItNmZjOS00NTU3LWFiZTctNzdjNGM5Y2Y0MDUwXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3315342",
+    "title": "Logan",
+    "year": 2017,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BM2JjODdkMGMtNmY2YS00OGM2LThiY2YtZGYyNzE4Nzc2ODA0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt5463162",
+    "title": "Deadpool 2",
+    "year": 2018,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGY3N2ZhYmMtYTlmYi00ZWIzLWJiZWMtMjgxMjljYTk3MDAwXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt6565702",
+    "title": "X-Men: Dark Phoenix",
+    "year": 2019,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjcwMDIyNjctMDVmNS00MzkyLTgxMDMtNTFmNTk0NDkyNzdjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4682266",
+    "title": "The New Mutants",
+    "year": 2020,
+    "type": "film",
+    "group": "X-Men",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGVlMjBkYmMtZDhmYS00N2QyLWI2YTgtMDU2N2UwOWYzM2MxXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0145487",
+    "title": "Spider-Man",
+    "year": 2002,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMDc4NzYzNzUtZmJhYS00MWQzLWE2OWMtZjExMDkzYTYxYjE5XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0316654",
+    "title": "Spider-Man 2",
+    "year": 2004,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGQ0YTQyYTgtNWI2YS00NTE2LWJmNDItNTFlMTUwNmFlZTM0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0413300",
+    "title": "Spider-Man 3",
+    "year": 2007,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODE2NzNhMDctYjUzMC00Y2M5LWI2Y2EtODJkZTFjN2Y5ODlmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0948470",
+    "title": "The Amazing Spider-Man",
+    "year": 2012,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMyOTM4MDMxNV5BMl5BanBnXkFtZTcwNjIyNzExOA@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1872181",
+    "title": "The Amazing Spider-Man 2",
+    "year": 2014,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTA5NDYxNTg0OV5BMl5BanBnXkFtZTgwODE5NzU1MTE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4633694",
+    "title": "Spider-Man: Into the Spider-Verse",
+    "year": 2018,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMwNDkxMTgzOF5BMl5BanBnXkFtZTgwNTkwNTQ3NjM@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9362722",
+    "title": "Spider-Man: Across the Spider-Verse",
+    "year": 2023,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNThiZjA3MjItZGY5Ni00ZmJhLWEwN2EtOTBlYTA4Y2E0M2ZmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1270797",
+    "title": "Venom",
+    "year": 2018,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTYwMDg5MDItNjhmZi00NmVmLThjNWItMmNkMjVkMWRhNzI2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt7097896",
+    "title": "Venom: Let There Be Carnage",
+    "year": 2021,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGIxMTU1MjItM2FmMi00YmFiLTgwNDMtMTczYmVjYTBhNGZhXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt5108870",
+    "title": "Morbius",
+    "year": 2022,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2UzYzFiZWUtOGU5ZC00YTIxLWFlNGUtMGU1YmI4OWUzN2FmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt11057302",
+    "title": "Madame Web",
+    "year": 2024,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODViOTZiOTQtOTc4ZC00ZjUxLWEzMjItY2ExMmNlNDliNjE4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt16366836",
+    "title": "Venom: The Last Dance",
+    "year": 2024,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDMyYWU4NzItZDY0MC00ODE2LTkyYTMtMzNkNDdmYmFhZDg0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt8790086",
+    "title": "Kraven the Hunter",
+    "year": 2024,
+    "type": "film",
+    "group": "Spider-Man (Sony)",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDU0YTI5ODAtN2NmMS00YTg3LTgyNDItN2RmOWEzOTkzZjcyXkEyXkFqcGc@._V1_SX300.jpg"
+   }
+  ]
+ },
+ {
+  "id": "dc",
+  "name": "DC",
+  "items": [
+   {
+    "id": "tt0770828",
+    "title": "Man of Steel",
+    "year": 2013,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk5ODk1NDkxMF5BMl5BanBnXkFtZTcwNTA5OTY0OQ@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2975590",
+    "title": "Batman v Superman: Dawn of Justice",
+    "year": 2016,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTJkYjdmYjYtOGMyNC00ZGU1LThkY2ItYTc1OTVlMmE2YWY1XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1386697",
+    "title": "Suicide Squad",
+    "year": 2016,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjM1OTMxNzUyM15BMl5BanBnXkFtZTgwNjYzMTIzOTE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0451279",
+    "title": "Wonder Woman",
+    "year": 2017,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjEzYmZkNjktODBmYi00NzNkLWIzMjItMjhkMWZiZTZlN2MwXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0974015",
+    "title": "Justice League",
+    "year": 2017,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjM5YmQxM2YtZjI2Yy00YjhhLTg5N2MtMTEyMzdlZDU3OTVhXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1477834",
+    "title": "Aquaman",
+    "year": 2018,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTk5ODg0OTU5M15BMl5BanBnXkFtZTgwMDQ3MDY3NjM@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0448115",
+    "title": "Shazam!",
+    "year": 2019,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWM1YjdmOGQtNGYyMC00NjMwLTk1OWUtMGYzM2NjYjliYzYyXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt7713068",
+    "title": "Birds of Prey and the Fantabulous Emancipation of One Harley Quinn",
+    "year": 2020,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTgwNWEwOWMtNGIxMy00YzU5LTk2MzgtMjAzMmM1MjZiY2RiXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt7126948",
+    "title": "Wonder Woman 1984",
+    "year": 2020,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTdkYjI0M2ItMmUxZi00YjU1LTgwM2ItODgxNDY0ODZhZDQzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt12361974",
+    "title": "Zack Snyder's Justice League",
+    "year": 2021,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNDA0MzM5YTctZTU2My00NGQ5LWE2NTEtNDM0MjZmMDBkOTZkXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt6334354",
+    "title": "The Suicide Squad",
+    "year": 2021,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWU3Y2NlZmEtMjJjNS00ZWMxLWE1MzctYWYyMjMzMDdkNTE4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt6443346",
+    "title": "Black Adam",
+    "year": 2022,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmM3OTM4NDktMmI2NS00OWU0LTg4OTQtNjZhMmFkYjhmOGY1XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt10151854",
+    "title": "Shazam! Fury of the Gods",
+    "year": 2023,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjdlYzAwYTMtMWJlOC00OTQ5LWJhMmYtMDhjNGY4M2RhMGU4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0439572",
+    "title": "The Flash",
+    "year": 2023,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmE2NzBjNGUtNTJiMy00N2UxLWEyYzMtYzFjODFhMGZlOTgzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9362930",
+    "title": "Blue Beetle",
+    "year": 2023,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTEyYzQzOTMtMWExNi00OWNjLTgwMDUtNzY0YjhmZDBiMTk2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9663764",
+    "title": "Aquaman and the Lost Kingdom",
+    "year": 2023,
+    "type": "film",
+    "group": "DCEU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjQ1ZTUzMWMtY2VkNS00ZDRjLWEwODYtYmFkMWJiNTQxMDUzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt5950044",
+    "title": "Superman",
+    "year": 2025,
+    "type": "film",
+    "group": "DCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGNkZWQzMTgtMWVlZC00YTdhLTg4MDktNzBkNTg5YzQwZDFlXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt8814476",
+    "title": "Supergirl",
+    "year": 2026,
+    "type": "film",
+    "group": "DCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWQzNjU2MDMtNzgxOS00YzcxLWE2YjYtMzY3OTAyOGJlMmQ5XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt34890576",
+    "title": "Clayface",
+    "year": 2026,
+    "type": "film",
+    "group": "DCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjNlMjM4NTAtYjE5YS00ZGYyLWEyMTYtNjFlMmIxZDEzYjhhXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt13146488",
+    "title": "Peacemaker",
+    "year": 2022,
+    "type": "series",
+    "group": "DCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDIyMGU2NTktOTM3YS00OTRjLWJiMmItNDEyNjVhZTZiZGUxXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt26545355",
+    "title": "Creature Commandos",
+    "year": 2024,
+    "type": "series",
+    "group": "DCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODVmMmM0MzUtODlhMC00Y2QwLWI0MTktZmNmY2JjYjM0OTI4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt26545992",
+    "title": "Lanterns",
+    "year": 2026,
+    "type": "series",
+    "group": "DCU",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTRiYzEwNWYtNTIxMi00OWZiLWI3ZjItYzI3ODYzNzc4MGIzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0096895",
+    "title": "Batman",
+    "year": 1989,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzZmZWViM2EtNzhlMi00NzBlLWE0MWEtZDFjMjk3YjIyNTBhXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0103776",
+    "title": "Batman Returns",
+    "year": 1992,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZTliMDVkYTktZDdlMS00NTAwLWJhNzYtMWIwMDZjN2ViMGFiXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0112462",
+    "title": "Batman Forever",
+    "year": 1995,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTUyNjJhZWItMTZkNS00NDc4LTllNjUtYTg3NjczMzA5ZTViXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0118688",
+    "title": "Batman & Robin",
+    "year": 1997,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzU3ZjE3M2UtM2E4Ni00MDI5LTkyZGUtOTFkMGIyYjNjZGU3XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0372784",
+    "title": "Batman Begins",
+    "year": 2005,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzA2NDQzZDEtNDU5Ni00YTlkLTg2OWEtYmQwM2Y1YTBjMjFjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0468569",
+    "title": "The Dark Knight",
+    "year": 2008,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTMxNTMwODM0NF5BMl5BanBnXkFtZTcwODAyMTk2Mw@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1345836",
+    "title": "The Dark Knight Rises",
+    "year": 2012,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTk4ODQzNDY3Ml5BMl5BanBnXkFtZTcwODA0NTM4Nw@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1877830",
+    "title": "The Batman",
+    "year": 2022,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMmU5NGJlMzAtMGNmOC00YjJjLTgyMzUtNjAyYmE4Njg5YWMyXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt7286456",
+    "title": "Joker",
+    "year": 2019,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzY3OWQ5NDktNWQ2OC00ZjdlLThkMmItMDhhNDk3NTFiZGU4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt11315808",
+    "title": "Joker: Folie à Deux",
+    "year": 2024,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTRlNmU1NzEtODNkNC00ZGM3LWFmNzQtMjBlMWRiYTcyMGRhXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4116284",
+    "title": "The Lego Batman Movie",
+    "year": 2017,
+    "type": "film",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcyNTEyOTY0M15BMl5BanBnXkFtZTgwOTAyNzU3MDI@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt15435876",
+    "title": "The Penguin",
+    "year": 2024,
+    "type": "series",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmU3MzYzOWEtOTdkZi00YzA1LTliMzQtNDdiZDBjY2FiNmFlXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3749900",
+    "title": "Gotham",
+    "year": 2014,
+    "type": "series",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTg0ZmM3N2QtYmFiMy00YzUzLWE1M2QtZWVhMzBiNGZjMmVjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0103359",
+    "title": "Batman: The Animated Series",
+    "year": 1992,
+    "type": "series",
+    "group": "Batman",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjM2NjMwMjctZmMxZi00ZTRiLWI1NTItZDc4YTc4YWI2NTRjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0078346",
+    "title": "Superman",
+    "year": 1978,
+    "type": "film",
+    "group": "Classics",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzFlZDJjMDAtZDYxZS00NzZhLTk2ODMtZWRlODA3Njk3ZTdmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0081573",
+    "title": "Superman II",
+    "year": 1980,
+    "type": "film",
+    "group": "Classics",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzg5ZjJkNGEtNzhjNy00YzI4LTlkZjItNTViNmYxNGZlZWE2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0348150",
+    "title": "Superman Returns",
+    "year": 2006,
+    "type": "film",
+    "group": "Classics",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjg1ZGRiMTEtYmU4Zi00NTkwLWJmODQtMjU3MTAyMGQ2OGZlXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0409459",
+    "title": "Watchmen",
+    "year": 2009,
+    "type": "film",
+    "group": "Classics",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmJiNTUwYWUtZDllNi00ODdjLWFmNTEtOTVlNmYxYTZhNzYzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1133985",
+    "title": "Green Lantern",
+    "year": 2011,
+    "type": "film",
+    "group": "Classics",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOWVjZWJmZjEtMjgzZC00N2ZkLTk3Y2ItM2FkOGY3MjhlNzBmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0360486",
+    "title": "Constantine",
+    "year": 2005,
+    "type": "film",
+    "group": "Classics",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjNhNTlmYmYtYjcxZi00ZDU1LTkxMWYtYzFlMWMzY2RiODM1XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0434409",
+    "title": "V for Vendetta",
+    "year": 2005,
+    "type": "film",
+    "group": "Classics",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDEwOTRjNjgtOGY0MC00NGYxLWFmYmQtNjc1ZjVhMTc0OWUxXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2193021",
+    "title": "Arrow",
+    "year": 2012,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjRlNjNlY2YtYzQxNS00ZTUzLTkwMTQtMjM0YjZlOWQwZmFkXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3107288",
+    "title": "The Flash",
+    "year": 2014,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjU0ZjZhNDQtMDhkYi00OWQyLWE3NGYtNzBlY2VmM2I4ZDg5XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4016454",
+    "title": "Supergirl",
+    "year": 2015,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGM4MzY3NzYtYjViZS00MmE4LTgxZmMtNTZkNDM5MDIwMDg1XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4532368",
+    "title": "Legends of Tomorrow",
+    "year": 2016,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTMwNTYzZGMtY2U3Yy00ZjgzLTg4MmUtNmRiMWIxOGQ4OGI2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0279600",
+    "title": "Smallville",
+    "year": 2001,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDU0ZDVjOTItMDNkMy00YTI0LWFjYzItY2M1NjU5NjAzZGViXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1043813",
+    "title": "Titans",
+    "year": 2018,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTJlNGQ3YmUtMGNjNC00OTE5LWFmYzEtNjJiMDNmZjk0ZjU0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt8416494",
+    "title": "Doom Patrol",
+    "year": 2019,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjY1MDExMzctMzQ4Mi00NmU1LWIyMWItZTkzZDk2YmY2NGI2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt7049682",
+    "title": "Watchmen",
+    "year": 2019,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGJkMmY5MTQtODg0MC00NTgxLTgwMTctODMxNGM0NDhhM2UxXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt11192306",
+    "title": "Superman & Lois",
+    "year": 2021,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMWU5NmFlYjktMmM1NS00NGMwLWIzN2MtMWQ2YTg0ZWMyNmVjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt7658402",
+    "title": "Harley Quinn",
+    "year": 2019,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWQyMjQzOGMtY2Y0Yy00NjJkLWE3YjItOGEwODE1MWRlMjVmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1751634",
+    "title": "The Sandman",
+    "year": 2022,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjk0M2ZhZTQtZjQ0NC00ODA2LWFkN2ItMTA0ZTc0MjJjODg0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt6025022",
+    "title": "Justice League Unlimited",
+    "year": 2004,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjBmYjE5ZmMtYTdlMi00MDgyLThlNjUtZDUzMGMzYWZkMWRjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1641384",
+    "title": "Young Justice",
+    "year": 2010,
+    "type": "series",
+    "group": "DC TV",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzM2NmZlY2UtNDNjNi00MGI4LWFkZjgtMzExNjQ2Mjk4MGNjXkEyXkFqcGc@._V1_SX300.jpg"
+   }
+  ]
+ },
+ {
+  "id": "star-wars",
+  "name": "Star Wars",
+  "items": [
+   {
+    "id": "tt0120915",
+    "title": "Star Wars: Episode I - The Phantom Menace",
+    "year": 1999,
+    "type": "film",
+    "group": "Skywalker saga",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODVhNGIxOGItYWNlMi00YTA0LWI3NTctZmQxZGUwZDEyZWI4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0121765",
+    "title": "Star Wars: Episode II - Attack of the Clones",
+    "year": 2002,
+    "type": "film",
+    "group": "Skywalker saga",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTgxMjY2YzUtZmVmNC00YjAwLWJlODMtNDBhNzllNzIzMjgxXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0121766",
+    "title": "Star Wars: Episode III - Revenge of the Sith",
+    "year": 2005,
+    "type": "film",
+    "group": "Skywalker saga",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTc4MTc3NTQ5OF5BMl5BanBnXkFtZTcwOTg0NjI4NA@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0076759",
+    "title": "Star Wars: Episode IV - A New Hope",
+    "year": 1977,
+    "type": "film",
+    "group": "Skywalker saga",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGUwMDk0Y2MtNjBlNi00NmRiLTk2MWYtMGMyMDlhYmI4ZDBjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0080684",
+    "title": "Star Wars: Episode V - The Empire Strikes Back",
+    "year": 1980,
+    "type": "film",
+    "group": "Skywalker saga",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTkxNGFlNDktZmJkNC00MDdhLTg0MTEtZjZiYWI3MGE5NWIwXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0086190",
+    "title": "Star Wars: Episode VI - Return of the Jedi",
+    "year": 1983,
+    "type": "film",
+    "group": "Skywalker saga",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNWEwOTI0MmUtMGNmNy00ODViLTlkZDQtZTg1YmQ3MDgyNTUzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2488496",
+    "title": "Star Wars: Episode VII - The Force Awakens",
+    "year": 2015,
+    "type": "film",
+    "group": "Skywalker saga",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTAzODEzNDAzMl5BMl5BanBnXkFtZTgwMDU1MTgzNzE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2527336",
+    "title": "Star Wars: Episode VIII - The Last Jedi",
+    "year": 2017,
+    "type": "film",
+    "group": "Skywalker saga",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjQ1MzcxNjg4N15BMl5BanBnXkFtZTgwNzgwMjY4MzI@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2527338",
+    "title": "Star Wars: Episode IX - The Rise of Skywalker",
+    "year": 2019,
+    "type": "film",
+    "group": "Skywalker saga",
+    "poster": "https://m.media-amazon.com/images/M/MV5BODg5ZTNmMTUtYThlNy00NjljLWE0MGUtYmQ1NDg4NWU5MjQ1XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3748528",
+    "title": "Rogue One: A Star Wars Story",
+    "year": 2016,
+    "type": "film",
+    "group": "Spin-offs",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjEwMzMxODIzOV5BMl5BanBnXkFtZTgwNzg3OTAzMDI@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3778644",
+    "title": "Solo: A Star Wars Story",
+    "year": 2018,
+    "type": "film",
+    "group": "Spin-offs",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTM2NTI3NTc3Nl5BMl5BanBnXkFtZTgwNzM1OTQyNTM@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1185834",
+    "title": "Star Wars: The Clone Wars",
+    "year": 2008,
+    "type": "film",
+    "group": "Spin-offs",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjExN2YwZmYtODlkNy00MTMzLWIwOTMtNDZlYWEzNjMxODBmXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt30825738",
+    "title": "Star Wars: The Mandalorian and Grogu",
+    "year": 2026,
+    "type": "film",
+    "group": "Spin-offs",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYjRkYzAzNjktZmRhMy00NjRiLWE0OTMtYmRmMTE5NDkzY2NlXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt8111088",
+    "title": "The Mandalorian",
+    "year": 2019,
+    "type": "series",
+    "group": "Live-action series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjgxZGM0OWUtZGY1MS00MWRmLTk2N2ItYjQyZTI1OThlZDliXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt13668894",
+    "title": "The Book of Boba Fett",
+    "year": 2021,
+    "type": "series",
+    "group": "Live-action series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BY2JlY2NkOWItYjAyZS00Yzc5LWE4ZWEtMGY2NzBlZDkzNjYzXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt8466564",
+    "title": "Obi-Wan Kenobi",
+    "year": 2022,
+    "type": "series",
+    "group": "Live-action series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOGU4ODlmNmMtMDM0OS00NTMxLWFlODUtZGFkMjU5NDdhMjgyXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt9253284",
+    "title": "Andor",
+    "year": 2022,
+    "type": "series",
+    "group": "Live-action series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGI2MTJjMjUtMTJhOC00YTY2LTg1NjUtMTdmMjg4YTk2YjM5XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt13622776",
+    "title": "Ahsoka",
+    "year": 2023,
+    "type": "series",
+    "group": "Live-action series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYTM3MjVjZjUtYTEyMi00OTA5LWExMzEtYjhhYmEyYzMzNTBiXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt12262202",
+    "title": "The Acolyte",
+    "year": 2024,
+    "type": "series",
+    "group": "Live-action series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYzkxYjcxOWUtNWM5Zi00MzY3LTliYjAtNGYyNjE5OWY2MmU4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt20600980",
+    "title": "Skeleton Crew",
+    "year": 2024,
+    "type": "series",
+    "group": "Live-action series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BN2VlZjA3ZTktODEzNC00ZDhlLWExMTQtZmZkNjRhNWJhMWNkXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0458290",
+    "title": "Star Wars: The Clone Wars",
+    "year": 2008,
+    "type": "series",
+    "group": "Animated series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTdiODQ1MDYtZjM5My00MmQ5LTk1ZWUtZWIwYjBhZGMxZDAyXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2930604",
+    "title": "Star Wars: Rebels",
+    "year": 2014,
+    "type": "series",
+    "group": "Animated series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZDc5YjgxNWUtYTE2Ni00NTI3LTkzZDctYzNjN2QxMzNiZmM2XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt12708542",
+    "title": "Star Wars: The Bad Batch",
+    "year": 2021,
+    "type": "series",
+    "group": "Animated series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYmQzN2ViOTYtMWUxMy00YzdlLWEzZjktOWVjY2YzN2RiN2Q5XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt20723374",
+    "title": "Star Wars: Tales of the Jedi",
+    "year": 2022,
+    "type": "series",
+    "group": "Animated series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTczMmM1ZjMtYjI1YS00YTM2LTg4ZGMtNDI2OTZjYmJlZjc3XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt13622982",
+    "title": "Star Wars: Visions",
+    "year": 2021,
+    "type": "series",
+    "group": "Animated series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNjc4OGI4MTQtOGE4ZC00YjU3LTk0NGEtYTBjMDUxYjZhN2ZjXkEyXkFqcGc@._V1_SX300.jpg"
+   }
+  ]
+ },
+ {
+  "id": "wizarding-world",
+  "name": "Wizarding World",
+  "items": [
+   {
+    "id": "tt0241527",
+    "title": "Harry Potter and the Sorcerer's Stone",
+    "year": 2001,
+    "type": "film",
+    "group": "Harry Potter",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNTU1MzgyMDMtMzBlZS00YzczLThmYWEtMjU3YmFlOWEyMjE1XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0295297",
+    "title": "Harry Potter and the Chamber of Secrets",
+    "year": 2002,
+    "type": "film",
+    "group": "Harry Potter",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNGJhM2M2MWYtZjIzMC00MDZmLThkY2EtOWViMDhhYjRhMzk4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0304141",
+    "title": "Harry Potter and the Prisoner of Azkaban",
+    "year": 2004,
+    "type": "film",
+    "group": "Harry Potter",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTY4NTIwODg0N15BMl5BanBnXkFtZTcwOTc0MjEzMw@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0330373",
+    "title": "Harry Potter and the Goblet of Fire",
+    "year": 2005,
+    "type": "film",
+    "group": "Harry Potter",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTIzNzUzOTk2NV5BMl5BanBnXkFtZTYwNTI4MDg2._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0373889",
+    "title": "Harry Potter and the Order of the Phoenix",
+    "year": 2007,
+    "type": "film",
+    "group": "Harry Potter",
+    "poster": "https://m.media-amazon.com/images/M/MV5BYWJmM2M1YzItMjY1Ni00YzRmLTg5YWYtNDFmNTJjNzQ0ODkyXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0417741",
+    "title": "Harry Potter and the Half-Blood Prince",
+    "year": 2009,
+    "type": "film",
+    "group": "Harry Potter",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzU3NDg4NTAyNV5BMl5BanBnXkFtZTcwOTg2ODg1Mg@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0926084",
+    "title": "Harry Potter and the Deathly Hallows: Part 1",
+    "year": 2010,
+    "type": "film",
+    "group": "Harry Potter",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTQ2OTE1Mjk0N15BMl5BanBnXkFtZTcwODE3MDAwNA@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1201607",
+    "title": "Harry Potter and the Deathly Hallows: Part 2",
+    "year": 2011,
+    "type": "film",
+    "group": "Harry Potter",
+    "poster": "https://m.media-amazon.com/images/M/MV5BOTA1Mzc2N2ItZWRiNS00MjQzLTlmZDQtMjU0NmY1YWRkMGQ4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt3183660",
+    "title": "Fantastic Beasts and Where to Find Them",
+    "year": 2016,
+    "type": "film",
+    "group": "Fantastic Beasts",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjMxOTM1OTI4MV5BMl5BanBnXkFtZTgwODE5OTYxMDI@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4123430",
+    "title": "Fantastic Beasts: The Crimes of Grindelwald",
+    "year": 2018,
+    "type": "film",
+    "group": "Fantastic Beasts",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZGIyZjk5ODctNDg3MC00YTgyLThmYTAtNjZkNzk4Y2JhMDRhXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt4123432",
+    "title": "Fantastic Beasts: The Secrets of Dumbledore",
+    "year": 2022,
+    "type": "film",
+    "group": "Fantastic Beasts",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZjJmNDc3NTMtZjU4Yy00N2FkLTljYWEtMGZlOTA4ODcwNTc3XkEyXkFqcGc@._V1_SX300.jpg"
+   }
+  ]
+ },
+ {
+  "id": "middle-earth",
+  "name": "Middle-earth",
+  "items": [
+   {
+    "id": "tt0120737",
+    "title": "The Lord of the Rings: The Fellowship of the Ring",
+    "year": 2001,
+    "type": "film",
+    "group": "The Lord of the Rings",
+    "poster": "https://m.media-amazon.com/images/M/MV5BNzIxMDQ2YTctNDY4MC00ZTRhLTk4ODQtMTVlOWY4NTdiYmMwXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0167261",
+    "title": "The Lord of the Rings: The Two Towers",
+    "year": 2002,
+    "type": "film",
+    "group": "The Lord of the Rings",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMGQxMDdiOWUtYjc1Ni00YzM1LWE2NjMtZTg3Y2JkMjEzMTJjXkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0167260",
+    "title": "The Lord of the Rings: The Return of the King",
+    "year": 2003,
+    "type": "film",
+    "group": "The Lord of the Rings",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTZkMjBjNWMtZGI5OC00MGU0LTk4ZTItODg2NWM3NTVmNWQ4XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt14824600",
+    "title": "The Lord of the Rings: The War of the Rohirrim",
+    "year": 2024,
+    "type": "film",
+    "group": "The Lord of the Rings",
+    "poster": "https://m.media-amazon.com/images/M/MV5BZWVlODY4ZGUtN2IxNS00ZTNiLWI5MDctOGI0YjBlYmFjMjg0XkEyXkFqcGc@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt0903624",
+    "title": "The Hobbit: An Unexpected Journey",
+    "year": 2012,
+    "type": "film",
+    "group": "The Hobbit",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTcwNTE4MTUxMl5BMl5BanBnXkFtZTcwMDIyODM4OA@@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt1170358",
+    "title": "The Hobbit: The Desolation of Smaug",
+    "year": 2013,
+    "type": "film",
+    "group": "The Hobbit",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMzU0NDY0NDEzNV5BMl5BanBnXkFtZTgwOTIxNDU1MDE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt2310332",
+    "title": "The Hobbit: The Battle of the Five Armies",
+    "year": 2014,
+    "type": "film",
+    "group": "The Hobbit",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMTYzNDE3OTQ3MF5BMl5BanBnXkFtZTgwODczMTg4MjE@._V1_SX300.jpg"
+   },
+   {
+    "id": "tt7631058",
+    "title": "The Lord of the Rings: The Rings of Power",
+    "year": 2022,
+    "type": "series",
+    "group": "Series",
+    "poster": "https://m.media-amazon.com/images/M/MV5BMjlhYTk3ZGQtNjdlYi00NDQyLTgxZTEtMzk0OTU5OTRhNGZhXkEyXkFqcGc@._V1_SX300.jpg"
+   }
+  ]
+ }
+]

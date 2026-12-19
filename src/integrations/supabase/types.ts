@@ -14,13 +14,50 @@ export type Database = {
   }
   public: {
     Tables: {
-      [_ in never]: never
+      tier_lists: {
+        Row: {
+          created_at: string
+          franchise: string
+          id: string
+          placements: NonNullable<Json>
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          franchise: string
+          id?: string
+          placements?: NonNullable<Json>
+          updated_at?: string
+        }
+        Update: {
+          created_at?: string
+          franchise?: string
+          id?: string
+          placements?: NonNullable<Json>
+          updated_at?: string
+        }
+        Relationships: []
+      }
     }
     Views: {
       [_ in never]: never
     }
     Functions: {
-      [_ in never]: never
+      create_tier_list: { Args: { p_franchise: string }; Returns: string }
+      get_tier_list: {
+        Args: { p_id: string }
+        Returns: {
+          franchise: string
+          id: string
+          placements: Json
+          updated_at: string
+        }[]
+      }
+      move_tier_item: {
+        Args: { p_id: string; p_item: string; p_order: number; p_tier: string }
+        Returns: Json
+      }
     }
     Enums: {
       [_ in never]: never

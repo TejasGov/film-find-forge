@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { Search, X, Bookmark, ArrowRight } from "lucide-react";
+import { Link } from "react-router-dom";
+import { Search, X, Bookmark, ArrowRight, LayoutList } from "lucide-react";
 import { PosterCanvas } from "@/components/PosterCanvas";
 import { MovieSheet } from "@/components/MovieSheet";
 import { MovieNight } from "@/components/MovieNight";
@@ -78,6 +79,9 @@ const Index = () => {
             <Search className="h-3.5 w-3.5" /> Search
             <kbd className="hidden font-mono text-[10px] text-muted-foreground/70 md:inline">⌘K</kbd>
           </button>
+          <Link to="/tiers" aria-label="Tier lists" className="inline-flex h-10 items-center gap-2.5 border border-foreground/15 bg-background/50 px-4 text-sm text-muted-foreground backdrop-blur-xl transition hover:border-foreground/40 hover:text-foreground">
+            <LayoutList className="h-3.5 w-3.5" /> <span className="hidden sm:inline">Tier lists</span>
+          </Link>
           <button
             onClick={() => loadWatchlist(MOVIES)}
             className="group inline-flex h-10 items-center gap-3 border border-foreground/15 bg-background/50 pl-3 pr-4 backdrop-blur-xl transition hover:border-primary/60"
