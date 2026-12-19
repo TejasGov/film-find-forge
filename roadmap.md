@@ -1,4 +1,3 @@
 # Current tasks
-- Completed: larger tier-board posters and matching drag previews.
-- Completed: shared S–F, Masterpiece–Unwatchable and custom tier names; rankings remain unchanged.
-- Verified: presets, custom names, persistence, two-browser collaboration and phone layout. All 11 tests passed.
+- Completed: unranked posters remain large; ranked posters shrink into compact, fixed-height rows.
+- Verified: all six rows fit at 1359×967 and 1280×800, including descriptive labels; placing a poster resizes it. All 11 tests passed.

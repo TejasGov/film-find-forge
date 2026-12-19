@@ -26,7 +26,7 @@ const Poster = ({ item }: { item: TierItem }) => (
   </>
 );
 
-const Tile = ({ item, selected, onPick }: { item: TierItem; selected: boolean; onPick: (id: string) => void }) => {
+const Tile = ({ item, selected, onPick, compact = false }: { item: TierItem; selected: boolean; onPick: (id: string) => void; compact?: boolean }) => {
   const drag = useDraggable({ id: item.id });
   const drop = useDroppable({ id: `item:${item.id}` });
   return (
@@ -38,7 +38,7 @@ const Tile = ({ item, selected, onPick }: { item: TierItem; selected: boolean; o
       aria-label={`${item.title} (${item.year})`}
       aria-pressed={selected}
       title={`${item.title} (${item.year})`}
-      className={`relative h-36 w-24 md:h-44 md:w-[118px] shrink-0 overflow-hidden bg-secondary ring-1 transition duration-200 hover:-translate-y-0.5 ${
+      className={`relative ${compact ? "h-[var(--tier-poster-height)] aspect-[2/3]" : "h-36 w-24 md:h-44 md:w-[118px]"} shrink-0 overflow-hidden bg-secondary ring-1 transition duration-200 hover:-translate-y-0.5 ${
         selected ? "ring-2 ring-primary shadow-glow" : drop.isOver ? "ring-2 ring-primary/60" : "ring-border"
       } ${drag.isDragging ? "opacity-30" : ""}`}
     >
@@ -58,7 +58,7 @@ const Row = ({ id, className, onClick, children }: { id: string; className: stri
 
 const Shell = ({ children }: { children: React.ReactNode }) => (
   <main className="min-h-screen bg-background text-foreground">
-    <div className="mx-auto max-w-6xl px-6 py-8">
+    <div className="mx-auto max-w-6xl px-6 py-5">
       <Link to="/tiers" className="inline-flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground transition hover:text-foreground">
         <ArrowLeft className="h-3.5 w-3.5" /> All tier lists
       </Link>
@@ -221,7 +221,7 @@ const TierList = () => {
 
   return (
     <Shell>
-      <div className="mt-8 flex flex-wrap items-end justify-between gap-5 border-b border-border pb-6">
+      <div className="mt-5 flex flex-wrap items-end justify-between gap-4 border-b border-border pb-4">
         <div>
           <p className="font-mono text-[10px] uppercase tracking-[0.3em] text-muted-foreground">Tier list · {ranked} of {shown.length} ranked</p>
           <h1 className="mt-2 font-display text-5xl leading-none">{franchise.name}, <span className="italic text-primary">ranked.</span></h1>
@@ -237,7 +237,7 @@ const TierList = () => {
         </div>
       </div>
 
-      <section className="mt-5 border border-foreground/15 bg-card p-4" aria-label="Tier naming options">
+      <section className="mt-3 border border-foreground/15 bg-card p-3" aria-label="Tier naming options">
         <div className="flex flex-wrap items-center gap-2">
           <span className="mr-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Tier style</span>
           <button disabled={rename.isPending} aria-pressed={!draftLabels && sameTierLabels(labels, STANDARD_LABELS)} className={chip(!draftLabels && sameTierLabels(labels, STANDARD_LABELS))} onClick={() => rename.mutate(STANDARD_LABELS)}>S–F</button>
@@ -263,7 +263,7 @@ const TierList = () => {
         )}
       </section>
 
-      <div className="mt-5 flex flex-wrap items-center gap-2">
+      <div className="mt-3 flex flex-wrap items-center gap-2">
         {TYPES.map((t) => (
           <button key={t.value} aria-pressed={type === t.value} onClick={() => setFilter("type", t.value === "all" ? null : t.value)} className={chip(type === t.value)}>
             {t.label}
@@ -277,26 +277,26 @@ const TierList = () => {
         ))}
       </div>
 
-      <p className="mt-5 text-xs text-muted-foreground" aria-live="polite">
+      <p className="mt-3 text-xs text-muted-foreground" aria-live="polite">
         {selectedItem ? <>Now tap a tier for <span className="text-foreground">{selectedItem.title}</span>.</> : "Drag a poster into a tier, or tap a poster and then tap a tier."}
       </p>
 
       <DndContext sensors={sensors} onDragStart={(e) => { setDragging(String(e.active.id)); setSelected(null); }} onDragEnd={onDragEnd} onDragCancel={() => setDragging(null)}>
-        <div className="mt-3 border border-foreground/15">
+        <div data-testid="tier-board" className="mt-3 border border-foreground/15" style={{ "--tier-poster-height": "clamp(48px, calc((100dvh - 360px) / 6 - 12px), 96px)" } as React.CSSProperties}>
           {TIERS.map((tier) => {
             const row = tierItems(shown, placements, tier);
             return (
-              <Row key={tier} id={`tier:${tier}`} onClick={() => selected && place(selected, tier)} className={`flex min-h-[10rem] md:min-h-[12rem] border-b border-foreground/10 transition-colors last:border-b-0 ${selected ? "cursor-pointer hover:bg-primary/5" : ""}`}>
+              <Row key={tier} id={`tier:${tier}`} onClick={() => selected && place(selected, tier)} className={`flex h-[calc(var(--tier-poster-height)+12px)] border-b border-foreground/10 transition-colors last:border-b-0 ${selected ? "cursor-pointer hover:bg-primary/5" : ""}`}>
                 <button
                   aria-label={`${labels[tier]} tier, ${row.length} titles`}
-                  className={`relative flex w-24 md:w-36 shrink-0 items-center justify-center px-2 text-center font-display ${labels[tier].length === 1 ? "text-4xl" : "text-lg md:text-2xl"}`}
+                  className={`relative flex w-24 md:w-36 shrink-0 items-center justify-center px-2 text-center font-display ${labels[tier].length === 1 ? "text-3xl" : "text-base md:text-xl"}`}
                   style={{ color: TIER_STRENGTH[tier] > 0.5 ? "hsl(var(--primary-foreground))" : "hsl(var(--foreground))" }}
                 >
                   <span className="absolute inset-0 bg-primary" style={{ opacity: TIER_STRENGTH[tier] }} />
                   <span className="relative min-w-0 break-words [overflow-wrap:anywhere]">{labels[tier]}</span>
                 </button>
-                <div data-testid={`tier-${tier}`} className="flex min-w-0 flex-1 flex-wrap content-start gap-2 p-2">
-                  {row.map((i) => <Tile key={i.id} item={i} selected={selected === i.id} onPick={pick} />)}
+                <div data-testid={`tier-${tier}`} className="flex min-w-0 flex-1 items-start gap-1.5 overflow-x-auto overflow-y-hidden p-1.5">
+                  {row.map((i) => <Tile key={i.id} item={i} selected={selected === i.id} onPick={pick} compact />)}
                 </div>
               </Row>
             );
