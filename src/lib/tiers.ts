@@ -2,6 +2,11 @@ import data from "@/data/franchises.json";
 
 export const TIERS = ["S", "A", "B", "C", "D", "F"] as const;
 export type Tier = (typeof TIERS)[number];
+export type TierLabels = Record<Tier, string>;
+export const STANDARD_LABELS: TierLabels = { S: "S", A: "A", B: "B", C: "C", D: "D", F: "F" };
+export const DESCRIPTIVE_LABELS: TierLabels = { S: "Masterpiece", A: "Excellent", B: "Good", C: "Average", D: "Disappointing", F: "Unwatchable" };
+export const validTierLabels = (labels: TierLabels) => TIERS.every((tier) => typeof labels[tier] === "string" && labels[tier].trim().length >= 1 && labels[tier].trim().length <= 32);
+export const sameTierLabels = (a: TierLabels, b: TierLabels) => TIERS.every((tier) => a[tier] === b[tier]);
 export type Placement = { t: Tier; o: number };
 /** Where each title sits, keyed by IMDb ID. A title that isn't here is unranked. */
 export type Placements = Record<string, Placement>;

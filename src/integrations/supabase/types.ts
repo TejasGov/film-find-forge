@@ -20,6 +20,7 @@ export type Database = {
           franchise: string
           id: string
           placements: NonNullable<Json>
+          tier_labels: NonNullable<Json>
           updated_at: string
         }
         ComputedFields: never
@@ -28,6 +29,7 @@ export type Database = {
           franchise: string
           id?: string
           placements?: NonNullable<Json>
+          tier_labels?: NonNullable<Json>
           updated_at?: string
         }
         Update: {
@@ -35,6 +37,7 @@ export type Database = {
           franchise?: string
           id?: string
           placements?: NonNullable<Json>
+          tier_labels?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: []
@@ -54,10 +57,21 @@ export type Database = {
           updated_at: string
         }[]
       }
+      get_tier_list_details: {
+        Args: { p_id: string }
+        Returns: {
+          franchise: string
+          id: string
+          placements: Json
+          tier_labels: Json
+          updated_at: string
+        }[]
+      }
       move_tier_item: {
         Args: { p_id: string; p_item: string; p_order: number; p_tier: string }
         Returns: Json
       }
+      set_tier_labels: { Args: { p_id: string; p_labels: Json }; Returns: Json }
     }
     Enums: {
       [_ in never]: never

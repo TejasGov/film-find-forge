@@ -5,8 +5,8 @@ import { DndContext, DragOverlay, MouseSensor, TouchSensor, useDraggable, useDro
 import { ArrowLeft, Check, Link2, Users } from "lucide-react";
 import { supabase } from "@/integrations/supabase/client";
 import { useToast } from "@/hooks/use-toast";
-import { TIERS, filterItems, franchiseById, orderFor, tierItems, unrankedItems, type Placements, type Tier, type TierItem, type TypeFilter } from "@/lib/tiers";
-import { getTierList, moveTierItem, rememberList, type TierListRow } from "@/services/tierLists";
+import { TIERS, STANDARD_LABELS, DESCRIPTIVE_LABELS, sameTierLabels, validTierLabels, filterItems, franchiseById, orderFor, tierItems, unrankedItems, type TierLabels, type Placements, type Tier, type TierItem, type TypeFilter } from "@/lib/tiers";
+import { getTierList, moveTierItem, setTierLabels, rememberList, type TierListRow } from "@/services/tierLists";
 
 const UUID = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
 const TYPES: { value: TypeFilter; label: string }[] = [
@@ -38,7 +38,7 @@ const Tile = ({ item, selected, onPick }: { item: TierItem; selected: boolean; o
       aria-label={`${item.title} (${item.year})`}
       aria-pressed={selected}
       title={`${item.title} (${item.year})`}
-      className={`relative h-24 w-16 shrink-0 overflow-hidden bg-secondary ring-1 transition duration-200 hover:-translate-y-0.5 ${
+      className={`relative h-36 w-24 md:h-44 md:w-[118px] shrink-0 overflow-hidden bg-secondary ring-1 transition duration-200 hover:-translate-y-0.5 ${
         selected ? "ring-2 ring-primary shadow-glow" : drop.isOver ? "ring-2 ring-primary/60" : "ring-border"
       } ${drag.isDragging ? "opacity-30" : ""}`}
     >
@@ -78,6 +78,7 @@ const TierList = () => {
   const [dragging, setDragging] = useState<string | null>(null);
   const [here, setHere] = useState(1);
   const [copied, setCopied] = useState(false);
+  const [draftLabels, setDraftLabels] = useState<TierLabels | null>(null);
   const channel = useRef<ReturnType<typeof supabase.channel> | null>(null);
   const sensors = useSensors(
     useSensor(MouseSensor, { activationConstraint: { distance: 6 } }),
@@ -87,6 +88,7 @@ const TierList = () => {
   const list = useQuery({ queryKey: key, queryFn: () => getTierList(id!), enabled: valid });
   const franchise = franchiseById(list.data?.franchise);
   const placements = list.data?.placements ?? {};
+  const labels = list.data?.labels ?? STANDARD_LABELS;
 
   useEffect(() => {
     if (!franchise || !id) return;
@@ -135,6 +137,16 @@ const TierList = () => {
       toast({ title: "That move didn't save", description: "Check your connection and try again." });
       queryClient.invalidateQueries({ queryKey: key });
     },
+  });
+
+  const rename = useMutation({
+    mutationFn: (next: TierLabels) => setTierLabels(id!, next),
+    onSuccess: (latest) => {
+      queryClient.setQueryData<TierListRow | null>(key, (old) => old ? { ...old, labels: latest } : old);
+      setDraftLabels(null);
+      channel.current?.send({ type: "broadcast", event: "moved", payload: {} });
+    },
+    onError: () => toast({ title: "Tier names didn't save", description: "Check your connection and try again." }),
   });
 
   if (!valid || (list.isSuccess && (!list.data || !franchise))) {
@@ -225,6 +237,32 @@ const TierList = () => {
         </div>
       </div>
 
+      <section className="mt-5 border border-foreground/15 bg-card p-4" aria-label="Tier naming options">
+        <div className="flex flex-wrap items-center gap-2">
+          <span className="mr-2 font-mono text-[10px] uppercase tracking-[0.2em] text-muted-foreground">Tier style</span>
+          <button disabled={rename.isPending} aria-pressed={!draftLabels && sameTierLabels(labels, STANDARD_LABELS)} className={chip(!draftLabels && sameTierLabels(labels, STANDARD_LABELS))} onClick={() => rename.mutate(STANDARD_LABELS)}>S–F</button>
+          <button disabled={rename.isPending} aria-pressed={!draftLabels && sameTierLabels(labels, DESCRIPTIVE_LABELS)} className={chip(!draftLabels && sameTierLabels(labels, DESCRIPTIVE_LABELS))} onClick={() => rename.mutate(DESCRIPTIVE_LABELS)}>Masterpiece–Unwatchable</button>
+          <button disabled={rename.isPending} aria-pressed={!!draftLabels || (!sameTierLabels(labels, STANDARD_LABELS) && !sameTierLabels(labels, DESCRIPTIVE_LABELS))} className={chip(!!draftLabels || (!sameTierLabels(labels, STANDARD_LABELS) && !sameTierLabels(labels, DESCRIPTIVE_LABELS)))} onClick={() => setDraftLabels({ ...labels })}>Custom names</button>
+          <span className="text-xs text-muted-foreground" role="status">{rename.isPending ? "Saving tier names…" : "Names are shared with everyone. Rankings stay put."}</span>
+        </div>
+        {draftLabels && (
+          <form className="mt-4" onSubmit={(e) => { e.preventDefault(); if (validTierLabels(draftLabels)) rename.mutate(draftLabels); }}>
+            <div className="grid grid-cols-2 gap-3 md:grid-cols-3">
+              {TIERS.map((tier) => (
+                <label key={tier} className="text-xs text-muted-foreground">{tier} tier name
+                  <input required maxLength={32} value={draftLabels[tier]} disabled={rename.isPending} onChange={(e) => setDraftLabels((prev) => ({ ...prev!, [tier]: e.target.value }))} className="mt-1 block h-10 w-full border border-foreground/20 bg-background px-3 text-sm text-foreground outline-none focus:border-primary" />
+                </label>
+              ))}
+            </div>
+            <div className="mt-3 flex items-center gap-3">
+              <button disabled={rename.isPending || !validTierLabels(draftLabels)} className="h-9 bg-primary px-4 text-sm text-primary-foreground disabled:opacity-50" type="submit">Save tier names</button>
+              <button disabled={rename.isPending} className="h-9 px-2 text-sm text-muted-foreground" type="button" onClick={() => setDraftLabels(null)}>Cancel</button>
+              <span className="text-xs text-muted-foreground">1–32 characters per name.</span>
+            </div>
+          </form>
+        )}
+      </section>
+
       <div className="mt-5 flex flex-wrap items-center gap-2">
         {TYPES.map((t) => (
           <button key={t.value} aria-pressed={type === t.value} onClick={() => setFilter("type", t.value === "all" ? null : t.value)} className={chip(type === t.value)}>
@@ -248,16 +286,16 @@ const TierList = () => {
           {TIERS.map((tier) => {
             const row = tierItems(shown, placements, tier);
             return (
-              <Row key={tier} id={`tier:${tier}`} onClick={() => selected && place(selected, tier)} className={`flex min-h-[7rem] border-b border-foreground/10 transition-colors last:border-b-0 ${selected ? "cursor-pointer hover:bg-primary/5" : ""}`}>
+              <Row key={tier} id={`tier:${tier}`} onClick={() => selected && place(selected, tier)} className={`flex min-h-[10rem] md:min-h-[12rem] border-b border-foreground/10 transition-colors last:border-b-0 ${selected ? "cursor-pointer hover:bg-primary/5" : ""}`}>
                 <button
-                  aria-label={`${tier} tier, ${row.length} titles`}
-                  className="relative flex w-16 shrink-0 items-center justify-center font-display text-4xl md:w-20"
+                  aria-label={`${labels[tier]} tier, ${row.length} titles`}
+                  className={`relative flex w-24 md:w-36 shrink-0 items-center justify-center px-2 text-center font-display ${labels[tier].length === 1 ? "text-4xl" : "text-lg md:text-2xl"}`}
                   style={{ color: TIER_STRENGTH[tier] > 0.5 ? "hsl(var(--primary-foreground))" : "hsl(var(--foreground))" }}
                 >
                   <span className="absolute inset-0 bg-primary" style={{ opacity: TIER_STRENGTH[tier] }} />
-                  <span className="relative">{tier}</span>
+                  <span className="relative min-w-0 break-words [overflow-wrap:anywhere]">{labels[tier]}</span>
                 </button>
-                <div data-testid={`tier-${tier}`} className="flex flex-1 flex-wrap content-start gap-2 p-2">
+                <div data-testid={`tier-${tier}`} className="flex min-w-0 flex-1 flex-wrap content-start gap-2 p-2">
                   {row.map((i) => <Tile key={i.id} item={i} selected={selected === i.id} onPick={pick} />)}
                 </div>
               </Row>
@@ -275,7 +313,7 @@ const TierList = () => {
 
         <DragOverlay dropAnimation={null}>
           {dragging && byId.get(dragging) ? (
-            <div className="relative h-24 w-16 rotate-3 overflow-hidden shadow-poster ring-2 ring-primary"><Poster item={byId.get(dragging)!} /></div>
+            <div className="relative h-36 w-24 md:h-44 md:w-[118px] rotate-3 overflow-hidden shadow-poster ring-2 ring-primary"><Poster item={byId.get(dragging)!} /></div>
           ) : null}
         </DragOverlay>
       </DndContext>

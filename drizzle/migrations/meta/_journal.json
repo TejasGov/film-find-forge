@@ -8,6 +8,13 @@
       "when": 1797658330896,
       "tag": "0000_create_tier_lists",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1797660985346,
+      "tag": "0001_shared_tier_labels",
+      "breakpoints": true
     }
   ]
 }

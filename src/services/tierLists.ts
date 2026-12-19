@@ -1,7 +1,7 @@
 import { supabase } from "@/integrations/supabase/client";
-import type { Placements, Tier } from "@/lib/tiers";
+import { STANDARD_LABELS, validTierLabels, type Placements, type Tier, type TierLabels } from "@/lib/tiers";
 
-export type TierListRow = { id: string; franchise: string; placements: Placements };
+export type TierListRow = { id: string; franchise: string; placements: Placements; labels: TierLabels };
 
 export async function createTierList(franchise: string): Promise<string> {
   const { data, error } = await supabase.rpc("create_tier_list", { p_franchise: franchise });
@@ -10,10 +10,17 @@ export async function createTierList(franchise: string): Promise<string> {
 }
 
 export async function getTierList(id: string): Promise<TierListRow | null> {
-  const { data, error } = await supabase.rpc("get_tier_list", { p_id: id });
+  const { data, error } = await supabase.rpc("get_tier_list_details", { p_id: id });
   if (error) throw error;
   const row = (data as any[])?.[0];
-  return row ? { id: row.id, franchise: row.franchise, placements: (row.placements ?? {}) as Placements } : null;
+  return row ? { id: row.id, franchise: row.franchise, placements: (row.placements ?? {}) as Placements, labels: row.tier_labels ?? STANDARD_LABELS } : null;
+}
+
+export async function setTierLabels(id: string, labels: TierLabels): Promise<TierLabels> {
+  if (!validTierLabels(labels)) throw new Error("Each tier needs a name of 1–32 characters.");
+  const { data, error } = await supabase.rpc("set_tier_labels", { p_id: id, p_labels: labels });
+  if (error) throw error;
+  return data as TierLabels;
 }
 
 /** tier = null puts the title back in the unranked pool. Returns everyone's latest placements. */
